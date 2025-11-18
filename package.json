@@ -1,0 +1,21 @@
+{
+  "name": "shanker",
+  "version": "1.0.0",
+  "description": "its node learn package",
+  "license": "ISC",
+  "author": "shanker",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
